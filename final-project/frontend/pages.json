@@ -1,0 +1,159 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "登录"
+			}
+		},
+		{
+			"path": "pages/teacher/home",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "教师工作台"
+			}
+		},
+		{
+			"path": "pages/teacher/create",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "生成组图"
+			}
+		},
+		{
+			"path": "pages/teacher/generator",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "内容生成"
+			}
+		},
+		{
+			"path": "pages/teacher/assistant",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "AI 问答"
+			}
+		},
+		{
+			"path": "pages/child/home",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "小朋友乐园"
+			}
+		},
+		{
+			"path": "pages/child/gallery",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "图库"
+			}
+		},
+		{
+			"path": "pages/child/story",
+			"style": {
+				"navigationBarTitleText": "看图说话"
+			}
+		},
+		{
+			"path": "pages/child/dream",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "我的梦想"
+			}
+		},
+		{
+			"path": "pages/child/chat",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "十万个为什么"
+			}
+		},
+		{
+			"path": "pages/child/badges",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "我的勋章"
+			}
+		},
+		{
+			"path": "pages/history/history",
+			"style": {
+				"navigationStyle": "custom",
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path": "pages/history/my-comics",
+			"style": {
+				"navigationBarTitleText": "我的连环画"
+			}
+		},
+		{
+			"path": "pages/history/my-plans",
+			"style": {
+				"navigationBarTitleText": "我的方案"
+			}
+		},
+		{
+			"path": "pages/history/my-generations",
+			"style": {
+				"navigationBarTitleText": "我的生成"
+			}
+		},
+		{
+			"path": "pages/history/my-stories",
+			"style": {
+				"navigationBarTitleText": "我的看图说话"
+			}
+		},
+		{
+			"path": "pages/history/my-dreams",
+			"style": {
+				"navigationBarTitleText": "我的梦想"
+			}
+		},
+		{
+			"path": "pages/teacher/class",
+			"style": {
+				"navigationBarTitleText": "班级管理"
+			}
+		},
+		{
+			"path": "pages/teacher/student-works",
+			"style": {
+				"navigationBarTitleText": "学生作品"
+			}
+		},
+		{
+			"path": "pages/teacher/comic-detail",
+			"style": {
+				"navigationBarTitleText": "连环画"
+			}
+		},
+		{
+			"path": "pages/child/join-class",
+			"style": {
+				"navigationBarTitleText": "我的班级"
+			}
+		},
+		{
+			"path": "pages/history/settings",
+			"style": {
+				"navigationBarTitleText": "设置"
+			}
+		},
+		{
+			"path": "pages/history/about",
+			"style": {
+				"navigationBarTitleText": "关于"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "幼儿园教师AI助手",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {}
+}
